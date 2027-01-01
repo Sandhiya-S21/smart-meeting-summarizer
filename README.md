@@ -39,6 +39,27 @@ A beginner-friendly Flask application that converts meeting transcripts into:
 
 The SQLite database file `meetings.db` is created automatically when the app starts.
 
+# Sample Files
+
+This folder shows how MeetBrief works, using a made-up meeting.
+
+| File | Description |
+|------|-------------|
+| `sample-transcript.txt` | Example meeting transcript to paste into the app |
+| `home.png` | Screenshot of the input form |
+| `result.png` | Screenshot of the summary, action items and key points |
+| `history.png` | Screenshot of the saved meetings page |
+
+## How to try it
+
+1. Run the app with `python app.py`.
+2. Open `http://127.0.0.1:5000` in your browser.
+3. Enter the title **College Event Website Review**.
+4. Paste the text from `sample-transcript.txt`.
+5. Click **Generate summary**.
+
+All names and details in these samples are fictional.
+
 ## How it works
 The summarizer ranks sentences using the frequency of meaningful words and selects the highest-scoring sentences. Action items are detected using task-related phrases such as "will", "need to", "follow up", and "prepare".
 
