@@ -48,7 +48,7 @@ This folder shows how MeetBrief works, using a made-up meeting.
 | `sample-transcript.txt` | Example meeting transcript to paste into the app |
 | `home.png` | Screenshot of the input form |
 |`summary.png` |Screenshot of meeting summary ||
-| `result.png` | Screenshot of the summary, action items and key points |
+| `result.png` | Screenshot of the action items and key points |
 | `original.png` | Screenshot of original transcript |
 | `history.png` | Screenshot of the saved meetings page |
 
