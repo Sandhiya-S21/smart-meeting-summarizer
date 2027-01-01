@@ -50,6 +50,7 @@ This folder shows how MeetBrief works, using a made-up meeting.
 |`summary.png` |Screenshot of meeting summary ||
 | `result.png` | Screenshot of the summary, action items and key points |
 | `original.png` | Screenshot of original transcript |
+| `history.png` | Screenshot of the saved meetings page |
 
 ## How to try it
 
