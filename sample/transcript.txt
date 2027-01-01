@@ -1,0 +1,12 @@
+Good morning everyone, today we will discuss the progress of the college event website.
+The home page design is complete and the team is happy with the new layout.
+Priya will prepare the registration form by Friday.
+Arun reported that the login page is not working properly on mobile phones.
+Arun needs to fix the mobile login issue before the next review.
+We discussed the event schedule and decided to show it on a separate page.
+Divya will contact the event coordinator to collect the final schedule.
+The database for student registrations is ready for testing.
+Karthik should test the registration process and report any errors.
+The team agreed that the website launch is planned for the end of this month.
+We need to schedule a follow up meeting next Monday.
+Thank you all for your updates.
