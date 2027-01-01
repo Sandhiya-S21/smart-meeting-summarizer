@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}{{ meeting.title }} · MeetBrief{% endblock %}
+{% block content %}
+<div class="result-head">
+  <div><p class="eyebrow">MEETING SUMMARY</p><h1>{{ meeting.title }}</h1><p class="muted">Created {{ meeting.created_at }}</p></div>
+  <a class="button secondary" href="{{ url_for('export', meeting_id=meeting.id) }}">Export CSV ↓</a>
+</div>
+<section class="panel"><h2>📝 Summary</h2><p class="summary">{{ meeting.summary }}</p></section>
+<div class="grid">
+  <section class="panel"><h2>✓ Action items</h2><ul>{% for item in actions %}<li>{{ item }}</li>{% endfor %}</ul></section>
+  <section class="panel"><h2>◆ Key points</h2><ul>{% for point in points %}<li>{{ point }}</li>{% endfor %}</ul></section>
+</div>
+<section class="panel transcript"><h2>Original transcript</h2><p>{{ meeting.transcript }}</p></section>
+<a class="text-link" href="{{ url_for('index') }}">← Summarize another meeting</a>
+{% endblock %}

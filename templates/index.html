@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}New meeting · MeetBrief{% endblock %}
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">MEETING PRODUCTIVITY</p>
+  <h1>Make every meeting<br><span>easier to follow.</span></h1>
+  <p class="sub">Paste a transcript and get a concise summary, action items and key discussion points.</p>
+</section>
+<section class="panel">
+  <form method="POST">
+    <label for="title">Meeting title</label>
+    <input id="title" name="title" maxlength="120" placeholder="Example: Project planning meeting" required>
+    <label for="transcript">Meeting transcript</label>
+    <textarea id="transcript" name="transcript" rows="13" placeholder="Paste your meeting transcript here..." required></textarea>
+    <div class="form-bottom"><span>Tip: include complete sentences for better results.</span><button type="submit">Generate summary →</button></div>
+  </form>
+</section>
+{% endblock %}

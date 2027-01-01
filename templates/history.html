@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Meeting history · MeetBrief{% endblock %}
+{% block content %}
+<p class="eyebrow">YOUR WORKSPACE</p><h1>Meeting history</h1>
+{% if meetings %}
+  <section class="panel">
+  {% for meeting in meetings %}
+    <div class="history-row">
+      <div><a class="meeting-title" href="{{ url_for('result', meeting_id=meeting.id) }}">{{ meeting.title }}</a><p class="muted">{{ meeting.created_at }}</p></div>
+      <form method="POST" action="{{ url_for('delete', meeting_id=meeting.id) }}" onsubmit="return confirm('Delete this meeting?')"><button class="danger" type="submit">Delete</button></form>
+    </div>
+  {% endfor %}
+  </section>
+{% else %}
+  <section class="panel empty"><p>No saved meetings yet.</p><a class="button" href="{{ url_for('index') }}">Create your first summary</a></section>
+{% endif %}
+{% endblock %}
